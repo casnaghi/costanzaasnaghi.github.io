@@ -628,3 +628,81 @@ a.text-link:hover, .main-nav a:not([href="mandates.html"]):hover, .languages a:h
   .decision-stages li::before { top:.64rem; bottom:-.64rem; width:1px; height:auto; left:.26rem; }
   .decision-stages li::after { top:.37rem; }
 }
+
+/* Case directory and frequently asked questions */
+.career-index { margin:0 0 4rem; padding:0; list-style:none; border-top:3px double var(--forest); }
+.career-index > li { border-bottom:1px solid var(--line); }
+.record-entry { display:grid; grid-template-columns:6.4rem minmax(10rem,1fr) minmax(16rem,1.65fr) 1.3rem; align-items:baseline; gap:1.25rem; padding:1.5rem 0; text-decoration:none; }
+.record-entry h2 { margin:0; font:500 clamp(1.45rem,2.4vw,2rem)/1.1 var(--serif); }
+.record-entry p { margin:0; color:var(--ink); }
+.record-entry:hover h2,.record-entry:focus-visible h2 { text-decoration:underline; text-underline-offset:.15em; }
+.record-period { font-variant-numeric:tabular-nums; color:var(--secondary); }
+.faq-rows details { border-bottom:1px solid var(--line); padding:.9rem 0; }
+.faq-rows summary { display:flex; align-items:baseline; justify-content:space-between; gap:1rem; cursor:pointer; }
+.faq-rows summary::-webkit-details-marker { display:none; }
+.faq-rows summary::after { content:"+"; font-size:1.25rem; color:var(--forest); }
+.faq-rows details[open] summary::after { content:"−"; }
+.faq-rows h3 { margin:0; }
+.faq-rows details p { padding:.75rem 2rem .25rem 0; }
+@media(max-width:715px) {
+  .record-entry { grid-template-columns:minmax(0,1fr) 1rem; gap:.35rem; padding:1.2rem 0; }
+  .record-entry :is(.record-period,h2,p) { grid-column:1; }
+  .record-entry .arrow { grid-column:2; grid-row:2; }
+}
+@media print { .faq-rows details::details-content { display:contents; } }
+
+.hiring-lead {
+  display: grid;
+  grid-template-columns: minmax(0, 1.25fr) minmax(0, 1fr);
+  column-gap: clamp(2rem, 5vw, 5rem);
+  row-gap: 1.1rem;
+  padding-block: clamp(2rem, 4.2vw, 4.25rem);
+}
+.hiring-lead .role-line { grid-column: 1/-1; font-size: .79rem; }
+.hiring-lead h1 {
+  align-self: center;
+  font-size: clamp(2.65rem, 4.65vw, 4.65rem);
+  line-height: 1.05;
+  text-wrap: balance;
+  overflow-wrap: break-word;
+}
+.hiring-lede {
+  align-self: center;
+  border-left: 1px solid var(--line);
+  padding-left: clamp(1.4rem, 2.7vw, 2.6rem);
+  font-size: clamp(1.05rem, 1.4vw, 1.3rem);
+  line-height: 1.5;
+}
+.outcomes-band { background: var(--forest); color: var(--paper); padding-block: 1.2rem clamp(1.7rem, 2.6vw, 2.7rem); }
+.outcome-label {
+  margin: 0 0 1.15rem;
+  color: var(--paper);
+  font: 600 .8rem/1.4 var(--text);
+  text-transform: uppercase;
+  letter-spacing: .1em;
+}
+.hiring-outcomes { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: clamp(1rem, 2vw, 2.2rem); }
+.hiring-outcomes li + li { padding-left: clamp(1rem, 2vw, 2.2rem); border-left: 1px solid var(--line); }
+.hiring-outcomes a { display: block; }
+.hiring-outcomes a:focus-visible { outline-color: var(--paper); }
+.outcome-metric { color: var(--paper); font: 400 clamp(1.7rem, 2.7vw, 2.85rem)/1.08 var(--serif); text-wrap: balance; }
+.hiring-outcomes h3 { margin-block: .8rem .2rem; color: var(--paper); font: 600 1rem/1.4 var(--text); }
+.hiring-outcomes small { display: block; color: var(--tint); font-size: .83rem; }
+.hiring-outcomes p { margin-top: .7rem; line-height: 1.5; }
+.hiring-outcomes a:hover h3 { text-decoration: underline; text-underline-offset: .22em; }
+.hiring-close { border-top: 1px solid var(--line); background: var(--tint); }
+.hiring-close nav { display: flex; flex-wrap: wrap; gap: .65rem 2rem; padding-block: 1.55rem; }
+.home-questions .text-link { display: inline-block; margin-top: .65rem; }
+@media (max-width: 760px) {
+  .hiring-lead, .hiring-outcomes { grid-template-columns: 1fr; }
+  .hiring-lede { border-left: 0; padding-left: 0; }
+  .hiring-outcomes li + li { padding: 1.1rem 0 0; border-left: 0; border-top: 1px solid var(--line); }
+  .hiring-outcomes h3 { margin-top: .35rem; }
+}
+
+.career-timeline { list-style:none; padding:0; margin:1rem 0; }
+.career-timeline li { display:grid; grid-template-columns:6.5rem 1fr; gap:1rem; border-top:1px solid var(--line); padding:1rem 0; }
+.career-timeline h3 { margin:0; font:500 1.28rem/1.25 var(--serif); }
+.career-timeline .timeline-dates { color:var(--forest); font-variant-numeric:tabular-nums; }
+.career-timeline li p { margin:.3rem 0 0; }
+@media(max-width:540px){.career-timeline li { grid-template-columns:1fr; gap:.3rem; }}
