@@ -1,18 +1,14 @@
-.mandate-page .mast .dek { max-width: 68ch; }
+.mandate-page .mast .dek { max-width: 108ch; font-size: clamp(1rem, 1.4vw, 1.16rem); text-wrap: pretty; }
 .reach-grid { display: grid; grid-template-columns: minmax(0, 1.65fr) minmax(0, .85fr); align-items: start; gap: clamp(1.4rem, 4vw, 4rem); border-top: 1px solid var(--forest); padding-block: clamp(1.7rem, 4vw, 3.4rem); }
 .reach-grid .inquiry { max-width: none; padding: 0; }
-.reach-grid .inquiry h2, .reach-details h2 { margin: 0 0 1rem; padding: 0; border: 0; font: 500 clamp(1.55rem, 2.6vw, 2.25rem)/1.12 var(--serif); color: var(--forest); }
+.reach-details h2 { margin: 0 0 1rem; padding: 0; border: 0; font: 500 clamp(1.55rem, 2.6vw, 2.25rem)/1.12 var(--serif); color: var(--forest); }
 .reach-details { background: var(--tint); border: 1px solid var(--line); padding: clamp(1.15rem, 2.5vw, 2.15rem); }
 .reach-details a { display: block; width: fit-content; margin: .55rem 0; color: var(--forest); overflow-wrap: anywhere; text-decoration: underline; text-underline-offset: .22em; }
 .reach-details h3 { margin: 1.55rem 0 .25rem; padding-top: 1rem; border-top: 1px solid var(--line); font: 600 1rem/1.35 var(--text); }
 .reach-details p { margin: 0; }
-.mandate-pillars { display: grid; grid-template-columns: minmax(0, 1.14fr) minmax(0, 1fr); margin-bottom: clamp(2.4rem, 5vw, 5rem); border-top: 1px solid var(--forest); }
-.mandate-pillar { border-bottom: 1px solid var(--line); padding: clamp(1.15rem, 2.65vw, 2.45rem) clamp(1.1rem, 3vw, 3.1rem) clamp(1.15rem, 2.65vw, 2.45rem) 0; }
-.mandate-pillar:nth-child(even) { padding-left: clamp(1.1rem, 3vw, 3.1rem); padding-right: 0; border-left: 1px solid var(--line); }
-.mandate-pillar .domain { margin: 0 0 .6rem; }
-.mandate-pillar h2 { margin: 0 0 .8rem; color: var(--forest); font: 500 clamp(1.4rem, 2.5vw, 2.1rem)/1.12 var(--serif); text-wrap: balance; }
-.mandate-pillar h2 + p { margin: 0; max-width: 58ch; }
+.reach-grid .inquiry-form { margin-top: 0; }
+.inquiry-form .privacy-note { margin: 0; max-width: 75ch; font-size: .925rem; color: var(--secondary); line-height: 1.5; }
+.inquiry-form [role="status"]:empty { margin: 0; }
 @media (max-width: 750px) {
-  .reach-grid, .mandate-pillars { grid-template-columns: 1fr; }
-  .mandate-pillar:nth-child(n) { border-left: 0; padding: 1.4rem 0; }
+  .reach-grid { grid-template-columns: 1fr; }
 }
