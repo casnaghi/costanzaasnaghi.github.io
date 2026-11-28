@@ -87,7 +87,7 @@ for (const group of disclosures) {
   group.addEventListener("toggle", () => {
     if (!group.open) return;
     for (const other of disclosures) {
-      if (other !== group && other.parentElement === group.parentElement) other.open = false;
+      if (other !== group && other.closest("nav") === group.closest("nav")) other.open = false;
     }
   });
 }

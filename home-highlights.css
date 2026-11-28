@@ -1,0 +1,23 @@
+.home-ai-highlight {
+  margin-top: clamp(2.4rem, 4.5vw, 4rem);
+  background: var(--tint);
+  border-block: 1px solid var(--line);
+}
+.home-ai-highlight > .shell {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1.75fr);
+  align-items: baseline;
+  gap: clamp(1rem, 4vw, 4rem);
+  padding-block: clamp(1.6rem, 3vw, 2.8rem);
+}
+.home-ai-highlight h2 {
+  margin: 0;
+  font: 500 clamp(1.7rem, 2.7vw, 2.7rem)/1.12 var(--serif);
+  color: var(--forest);
+  letter-spacing: -.02em;
+}
+.home-ai-highlight p { margin: 0; max-width: 65ch; }
+.home-ai-highlight a { display: inline-block; margin-top: .85rem; }
+@media (max-width: 760px) {
+  .home-ai-highlight > .shell { grid-template-columns: 1fr; gap: .8rem; }
+}

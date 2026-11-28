@@ -1,4 +1,4 @@
-/* Lead case and paired features share one editorial baseline. */
+/* A full-width lead case above the three supporting cases. */
 .leadership-directory .mast { padding-bottom:clamp(1.6rem,3vw,2.8rem); }
 .leadership-directory .mast .dek { max-width:67ch; }
 .directory-jumps { display:flex; flex-wrap:wrap; align-items:baseline; gap:.65rem 0; border-block:1px solid var(--line); padding-block:1rem; }
@@ -17,6 +17,13 @@
 .directory-card:first-child { grid-column:1/-1; display:grid; grid-template-columns:minmax(0,.85fr) minmax(0,1.15fr); gap:clamp(1.5rem,4vw,3.7rem); align-items:start; border-color:var(--forest); background:var(--tint); }
 .directory-card:first-child h2 { font-size:clamp(2.05rem,3.3vw,3.4rem); }
 .directory-card:first-child .directory-copy { border-left:1px solid var(--line); padding:0 0 0 clamp(1.3rem,3vw,2.8rem); }
+@media(min-width:1050px) {
+  .directory-cards { grid-template-columns:repeat(3,minmax(0,1fr)); }
+}
+@media(min-width:761px) and (max-width:1049px) {
+  .directory-card:last-child { grid-column:1/-1; display:grid; grid-template-columns:minmax(0,.85fr) minmax(0,1.15fr); gap:2rem; }
+  .directory-card:last-child .directory-copy { padding:0; }
+}
 @media(max-width:760px) {
   .directory-cards { grid-template-columns:1fr; }
   .directory-card:first-child { display:flex; gap:0; align-items:stretch; }
