@@ -6,7 +6,7 @@
   // A link to a specific page or language always retains its own edition.
   try {
     const saved = localStorage.getItem("casite-lang");
-    if (home && ["nl", "it"].includes(saved)) {
+    if (home && saved === "nl") {
       const target = new URL(saved + "/index.html", window.location.href);
       target.search = window.location.search;
       target.hash = window.location.hash;

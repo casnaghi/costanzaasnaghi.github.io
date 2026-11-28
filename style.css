@@ -706,3 +706,28 @@ a.text-link:hover, .main-nav a:not([href="mandates.html"]):hover, .languages a:h
 .career-timeline .timeline-dates { color:var(--forest); font-variant-numeric:tabular-nums; }
 .career-timeline li p { margin:.3rem 0 0; }
 @media(max-width:540px){.career-timeline li { grid-template-columns:1fr; gap:.3rem; }}
+
+/* Article typography, marginal contents and end matter */
+.essay-end { display:grid; grid-template-columns:minmax(0,1fr) auto; gap:1rem 2rem; align-items:end; border-block:1px solid var(--forest); padding:1.3rem clamp(1rem,3vw,2rem); margin:2rem 0 .5rem; background:var(--tint); }
+.essay-end .kicker { margin:0 0 .35rem; }
+.essay-end > div > a { font:500 clamp(1.3rem,2.6vw,1.8rem)/1.24 var(--serif); }
+.essay-end > a { justify-self:start; }
+.essay-page .story + .story { border-top:0; }
+.essay-page .byline { color:var(--forest); margin-top:1rem; padding-top:.6rem; border-top:1px solid var(--line); width:fit-content; }
+.margin-nav nav { border-left:1px solid var(--line); padding-left:1rem; }
+.home-questions .edition-grid > li, #questions .edition-grid > li { padding-block:1rem; }
+#technology-ai > .text-link { display:inline-block; margin-top:.85rem; }
+.section-head + .approach-intro { max-width:70ch; }
+.site-tree > ul > li > ul { display:grid; grid-template-columns:minmax(0,1.15fr) minmax(0,1fr); gap:0 2.5rem; border-left:0; padding-left:0; }
+.site-tree > ul > li > ul > li { padding:1rem 0; }
+@media (min-width:900px) {
+ .essay-page .mast { display:grid; grid-template-columns:minmax(0,1.4fr) minmax(0,1fr); gap:0 3rem; align-items:end; }
+ .essay-page .mast .crumbs,.essay-page .mast .domain { grid-column:1/-1; }
+ .essay-page .mast h1 { grid-column:1; grid-row:3 / span 2; }
+ .essay-page .mast .dek { grid-column:2; grid-row:3; border-left:1px solid var(--line); padding-left:1.4rem; margin:0; }
+ .essay-page .mast .byline { grid-column:2; grid-row:4; margin-left:1.4rem; }
+}
+@media(max-width:650px) {
+ .essay-end,.site-tree > ul > li > ul { grid-template-columns:1fr; }
+ .essay-end { align-items:start; }
+}
