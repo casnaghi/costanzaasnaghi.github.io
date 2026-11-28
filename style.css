@@ -744,3 +744,6 @@ a.text-link:hover, .main-nav a:not(.nav-contact):hover, .languages a:hover, .mar
   .mobile-navigation .menu-pair summary { position:absolute; top:0; right:0; width:2.7rem; min-height:2.5rem; justify-content:center; }
   .mobile-navigation .menu-pair .subnav { position:static; }
 }
+
+.credentials-list { list-style: disc; padding-inline-start: 1.35rem; }
+.credentials-list li { margin-block: .55rem; padding-inline-start: .2rem; }
