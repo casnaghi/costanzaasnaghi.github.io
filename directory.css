@@ -29,3 +29,8 @@
   .directory-card:first-child { display:flex; gap:0; align-items:stretch; }
   .directory-card:first-child .directory-copy { border:0; padding:1rem 0 0; }
 }
+
+.people-feature { border-block: 1px solid var(--forest); background: var(--tint); padding: clamp(1.2rem,2.7vw,2.2rem); margin-bottom: clamp(2rem,5vw,4rem); }
+.people-feature h2 { margin: 0; font: 500 clamp(1.35rem,2.1vw,1.9rem)/1.18 var(--serif); }
+.people-feature a { text-underline-offset: .18em; }
+.people-feature p { margin: .55rem 0 0; }
