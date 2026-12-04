@@ -598,7 +598,7 @@ a.text-link:hover, .main-nav a:not(.nav-contact):hover, .languages a:hover, .mar
 }
 
 .foot-inner { justify-content:space-between; align-items:baseline; }
-.foot-inner p { margin:0; font-size:.95rem; }
+.foot-inner p { margin:0; font-size:.875rem; }
 .site-tree { padding-bottom:4rem; }
 .site-tree ul { list-style:none; margin:0; }
 .site-tree > ul { padding:0; }
@@ -759,3 +759,26 @@ a.text-link:hover, .main-nav a:not(.nav-contact):hover, .languages a:hover, .mar
 .ai-quality .story p:not(.kicker) { margin: 0; }
 .ai-quality .related { grid-column: 2; }
 @media (max-width: 700px) { .ai-quality .story { display: block; } .ai-quality .story h2 { margin-bottom: .7rem; } }
+
+.career-connections {
+  width: 100%;
+  margin-top: 1.4rem;
+  border-collapse: collapse;
+  table-layout: fixed;
+  text-align: left;
+  line-height: 1.5;
+}
+.career-connections :is(th, td) {
+  padding: .8rem 0;
+  vertical-align: top;
+  overflow-wrap: anywhere;
+}
+.career-connections th { color: var(--forest); font-weight: 600; text-align: left; }
+.career-connections th:first-child { width: 34%; }
+.career-connections tr > :nth-child(2) { padding-left: 1rem; }
+.career-connections tbody tr { border-top: 1px solid var(--line); }
+@media (max-width: 600px) {
+  .career-connections { font-size: .95rem; hyphens: auto; }
+  .career-connections th:first-child { width: 43%; }
+  .career-connections tr > :nth-child(2) { padding-left: .75rem; }
+}
