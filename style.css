@@ -561,7 +561,7 @@ a.text-link:hover, .main-nav a:not(.nav-contact):hover, .languages a:hover, .mar
 .award-list time { font-weight:600; color:var(--forest); }
 .atlas-credit,.atlas-source,.map-legend { margin-top:.55rem; font-size:.87rem; }
 .map-legend summary { color:var(--forest); cursor:pointer; }
-.atlas-cards img { background:var(--tint); }
+.atlas-cards img { background:#fff; }
 
 /* The contents menus use native disclosures in each edition. */
 .nav-group { position:relative; color:#243E34; }
@@ -782,3 +782,9 @@ a.text-link:hover, .main-nav a:not(.nav-contact):hover, .languages a:hover, .mar
   .career-connections th:first-child { width: 43%; }
   .career-connections tr > :nth-child(2) { padding-left: .75rem; }
 }
+
+/* Research overview: matched original NACIS maps, full white figure panels. */
+.featured-california .atlas-cards figure > a { display:block; background:#fff; border:1px solid var(--line); }
+.featured-california .atlas-cards figure > a > img { display:block; width:100%; height:clamp(16rem,26vw,24rem); object-fit:contain; object-position:center; background:#fff; border:0; }
+.featured-california .atlas-cards figcaption { padding-top:.65rem; }
+@media (max-width:760px) { .featured-california .atlas-cards figure > a > img { height:auto; max-height:28rem; } }
