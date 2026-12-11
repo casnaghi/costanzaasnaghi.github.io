@@ -91,3 +91,10 @@
   .home-research-body, .home-project-body { grid-template-columns: 1fr; gap: .65rem; }
   .home-research-body figure, .home-project-body figure { max-width: 13rem; }
 }
+
+/* Keep the original scholarly map a thumbnail rather than a feature image. */
+.home-research-body { grid-template-columns: minmax(0, 9.5rem) minmax(0, 1fr); }
+@media (max-width: 480px) {
+  .home-research-body { grid-template-columns: minmax(0, 6rem) minmax(0, 1fr); }
+  .home-project-body > div { grid-row: 1; }
+}
