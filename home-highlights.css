@@ -102,3 +102,14 @@
 /* Match the editorial label to the top of its visual and keep the plus legible. */
 #independent-projects { align-items: start; }
 .hiring-outcomes .metric-plus { font-family: var(--text); font-size: .75em; font-weight: 400; vertical-align: .08em; }
+
+/* Compact app identity and scholarly image credit. */
+.home-research-body figcaption { overflow-wrap: anywhere; }
+.home-research-body .map-attribution { display: block; margin-top: .2rem; font-size: .68rem; line-height: 1.4; }
+.home-research-body .map-attribution a { text-decoration: underline; text-underline-offset: .1em; }
+#independent-projects .project-identity { display: flex; align-items: center; gap: .75rem; margin-top: .65rem; }
+#independent-projects .app-icon { display: block; flex: 0 0 2.8rem; width: 2.8rem; height: 2.8rem; border-radius: .55rem; background: var(--forest); color: var(--paper); padding: .36rem; }
+#independent-projects .project-identity > div { min-width: 0; }
+#independent-projects .project-status { margin-bottom: .45rem; color: var(--secondary); font-size: .79rem; font-weight: 600; }
+#independent-projects .home-app-copy p { max-width: 62ch; }
+@media (max-width: 760px) { #independent-projects .project-identity { margin-top: .45rem; } }
