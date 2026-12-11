@@ -231,4 +231,14 @@
     <xhtml:link rel="alternate" hreflang="nl" href="https://casnaghi.github.io/costanzaasnaghi.github.io/nl/optionography.html"/>
   </url>
   <url><loc>https://casnaghi.github.io/costanzaasnaghi.github.io/optionography-demo.html</loc></url>
+  <url>
+    <loc>https://casnaghi.github.io/costanzaasnaghi.github.io/governance-demo.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://casnaghi.github.io/costanzaasnaghi.github.io/governance-demo.html"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://casnaghi.github.io/costanzaasnaghi.github.io/nl/governance-demo.html"/>
+  </url>
+  <url>
+    <loc>https://casnaghi.github.io/costanzaasnaghi.github.io/nl/governance-demo.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://casnaghi.github.io/costanzaasnaghi.github.io/governance-demo.html"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://casnaghi.github.io/costanzaasnaghi.github.io/nl/governance-demo.html"/>
+  </url>
 </urlset>
