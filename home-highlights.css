@@ -123,3 +123,18 @@
 #research .research-copy { max-width: 62ch; }
 #research .research-copy .text-link { display: inline-block; margin-top: .55rem; }
 .home-evidence-subtitle { font: 400 clamp(1.25rem,1.8vw,1.65rem)/1.22 var(--serif); color: var(--forest); margin-top: .4rem; }
+
+/* Compact corporate governance examples; illustration only. */
+.home-governance{padding-block:clamp(1.5rem,3vw,2.5rem);border-bottom:1px solid var(--line)}
+.home-governance-intro{max-width:76ch;margin:.4rem 0 1.15rem;color:var(--secondary)}
+.home-governance-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1.5rem 2rem}
+.home-gov-card{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.35fr);gap:.9rem;align-items:start;min-width:0}
+.home-gov-card + .home-gov-card{border-left:1px solid var(--line);padding-left:1.5rem}
+.home-gov-card h3{font:400 clamp(1.2rem,1.8vw,1.65rem)/1.2 var(--serif);margin-bottom:.45rem}
+.home-gov-card p{font-size:.88rem;line-height:1.5}
+.home-gov-card .text-link{display:inline-block;margin-top:.6rem}
+.home-gov-card svg{display:block;width:100%;height:auto;border:1px solid var(--line);background:var(--paper)}
+.home-gov-caption{margin-top:.9rem;color:var(--secondary);font-size:.74rem}
+@media(max-width:980px){.home-gov-card{grid-template-columns:1fr}.home-gov-card svg{max-width:20rem}}
+@media(max-width:600px){.home-governance-grid{grid-template-columns:1fr;gap:1.25rem}.home-gov-card{grid-template-columns:minmax(0,1fr) minmax(0,1.25fr);gap:.7rem}.home-gov-card + .home-gov-card{border-left:0;padding:1.25rem 0 0;border-top:1px solid var(--line)}}
+@media(max-width:360px){.home-gov-card{grid-template-columns:1fr}.home-gov-card svg{max-width:13rem}}
