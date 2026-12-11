@@ -113,3 +113,13 @@
 #independent-projects .project-status { margin-bottom: .45rem; color: var(--secondary); font-size: .79rem; font-weight: 600; }
 #independent-projects .home-app-copy p { max-width: 62ch; }
 @media (max-width: 760px) { #independent-projects .project-identity { margin-top: .45rem; } }
+
+/* A unifying professional statement and three evidence streams. */
+#professional-contribution { display: block; padding-block: clamp(2rem,4vw,3.8rem); border-bottom: 1px solid var(--line); }
+#professional-contribution h2 { font: 600 .76rem/1.5 var(--text); text-transform: uppercase; letter-spacing: .12em; color: var(--accent); margin-bottom: .85rem; }
+#professional-contribution .contribution-statement { font: 400 clamp(1.95rem,3.6vw,3.6rem)/1.14 var(--serif); color: var(--forest); max-width: 32ch; text-wrap: pretty; }
+#professional-contribution .contribution-context { margin-top: 1rem; max-width: 76ch; }
+#research.home-research-note { padding-block: clamp(1.5rem,3vw,2.5rem); }
+#research .research-copy { max-width: 62ch; }
+#research .research-copy .text-link { display: inline-block; margin-top: .55rem; }
+.home-evidence-subtitle { font: 400 clamp(1.25rem,1.8vw,1.65rem)/1.22 var(--serif); color: var(--forest); margin-top: .4rem; }
