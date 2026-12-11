@@ -56,3 +56,141 @@
 @media (max-width: 760px) {
   .method-note { grid-template-columns: 1fr; gap: .6rem; }
 }
+
+/* Homepage editorial index and compact research features */
+#professional-contribution { border-bottom: 0; padding-bottom: 1.15rem; }
+#professional-contribution p + p { margin-top: .75rem; }
+.home-section-label { margin: 0 0 .45rem; font: 600 .76rem/1.5 var(--text); text-transform: uppercase; letter-spacing: .12em; color: var(--accent); }
+.home-research-note { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 2fr); gap: 1rem 2rem; padding: 1rem 0 1.65rem; border-bottom: 1px solid var(--line); align-items: start; }
+.home-research-body, .home-project-body { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.8fr); gap: 1rem 1.35rem; align-items: start; }
+.home-research-body img, .home-project-body img { display: block; width: 100%; height: auto; }
+.home-research-body figure, .home-project-body figure { margin: 0; }
+.home-research-body figcaption, .home-project-body figcaption { margin-top: .35rem; font-size: .73rem; line-height: 1.4; color: var(--secondary); }
+.home-research-body .text-link, .home-project-body .text-link { display: inline-block; margin-top: .55rem; }
+.home-questions.home-editorial-index { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 2fr); gap: 1rem 2rem; margin-block: 0; padding-block: clamp(1.5rem, 3vw, 2.5rem); border-bottom: 1px solid var(--line); }
+.home-editorial-index .index-intro { margin-top: .65rem; max-width: 32ch; color: var(--secondary); }
+.home-essay-list { min-width: 0; }
+.home-essay-list li + li { border-top: 1px solid var(--line); }
+.home-essay-list a { display: grid; grid-template-columns: minmax(0, 1fr) auto; align-items: center; gap: .75rem; padding: .8rem 0; }
+.home-essay-list li:first-child a { padding-top: 0; }
+.home-essay-list li:last-child a { padding-bottom: 0; }
+.home-essay-list .domain { margin: 0 0 .22rem; font-size: .69rem; }
+.home-essay-list h3 { font: 400 clamp(1.2rem, 1.8vw, 1.65rem)/1.22 var(--serif); }
+.home-essay-list a:hover h3 { text-decoration: underline; text-underline-offset: .15em; }
+.home-essay-list .index-arrow { font-size: 1.2rem; color: var(--forest); }
+#independent-projects { border-bottom: 0; }
+#independent-projects .project-name { font: 500 clamp(1.65rem, 2.3vw, 2.3rem)/1.15 var(--serif); }
+#independent-projects .project-subtitle { margin-top: .35rem; font-size: .95rem; line-height: 1.4; color: var(--secondary); }
+#independent-projects .home-section-label { font: 600 .76rem/1.5 var(--text); letter-spacing: .12em; color: var(--accent); }
+@media (max-width: 760px) {
+  .home-research-note, .home-questions.home-editorial-index { grid-template-columns: 1fr; gap: .9rem; }
+  .home-editorial-index .index-intro { max-width: 62ch; }
+  .home-research-body, .home-project-body { grid-template-columns: minmax(0, 1fr) minmax(0, 1.8fr); }
+}
+@media (max-width: 480px) {
+  .home-research-body, .home-project-body { grid-template-columns: 1fr; gap: .65rem; }
+  .home-research-body figure, .home-project-body figure { max-width: 13rem; }
+}
+
+/* Keep the original scholarly map a thumbnail rather than a feature image. */
+.home-research-body { grid-template-columns: minmax(0, 9.5rem) minmax(0, 1fr); }
+@media (max-width: 480px) {
+  .home-research-body { grid-template-columns: minmax(0, 6rem) minmax(0, 1fr); }
+  .home-project-body > div { grid-row: 1; }
+}
+
+/* Match the editorial label to the top of its visual and keep the plus legible. */
+#independent-projects { align-items: start; }
+.hiring-outcomes .metric-plus { font-family: var(--text); font-size: .75em; font-weight: 400; vertical-align: .08em; }
+
+/* Compact app identity and scholarly image credit. */
+.home-research-body figcaption { overflow-wrap: anywhere; }
+.home-research-body .map-attribution { display: block; margin-top: .2rem; font-size: .68rem; line-height: 1.4; }
+.home-research-body .map-attribution a { text-decoration: underline; text-underline-offset: .1em; }
+#independent-projects .project-identity { display: flex; align-items: center; gap: .75rem; margin-top: .65rem; }
+#independent-projects .app-icon { display: block; flex: 0 0 2.8rem; width: 2.8rem; height: 2.8rem; border-radius: .55rem; background: var(--forest); color: var(--paper); padding: .36rem; }
+#independent-projects .project-identity > div { min-width: 0; }
+#independent-projects .project-status { margin-bottom: .45rem; color: var(--secondary); font-size: .79rem; font-weight: 600; }
+#independent-projects .home-app-copy p { max-width: 62ch; }
+@media (max-width: 760px) { #independent-projects .project-identity { margin-top: .45rem; } }
+
+/* A unifying professional statement and three evidence streams. */
+#professional-contribution { display: block; padding-block: clamp(2rem,4vw,3.8rem); border-bottom: 1px solid var(--line); }
+#professional-contribution h2 { font: 600 .76rem/1.5 var(--text); text-transform: uppercase; letter-spacing: .12em; color: var(--accent); margin-bottom: .85rem; }
+#professional-contribution .contribution-statement { font: 400 clamp(1.95rem,3.6vw,3.6rem)/1.14 var(--serif); color: var(--forest); max-width: 32ch; text-wrap: pretty; }
+#professional-contribution .contribution-context { margin-top: 1rem; max-width: 76ch; }
+#research.home-research-note { padding-block: clamp(1.5rem,3vw,2.5rem); }
+#research .research-copy { max-width: 62ch; }
+#research .research-copy .text-link { display: inline-block; margin-top: .55rem; }
+.home-evidence-subtitle { font: 400 clamp(1.25rem,1.8vw,1.65rem)/1.22 var(--serif); color: var(--forest); margin-top: .4rem; }
+
+/* Compact corporate governance examples; illustration only. */
+.home-governance{padding-block:clamp(1.5rem,3vw,2.5rem);border-bottom:1px solid var(--line)}
+.home-governance-intro{max-width:76ch;margin:.4rem 0 1.15rem;color:var(--secondary)}
+.home-governance-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1.5rem 2rem}
+.home-gov-card{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.35fr);gap:.9rem;align-items:start;min-width:0}
+.home-gov-card + .home-gov-card{border-left:1px solid var(--line);padding-left:1.5rem}
+.home-gov-card h3{font:400 clamp(1.2rem,1.8vw,1.65rem)/1.2 var(--serif);margin-bottom:.45rem}
+.home-gov-card p{font-size:.88rem;line-height:1.5}
+.home-gov-card .text-link{display:inline-block;margin-top:.6rem}
+.home-gov-card svg{display:block;width:100%;height:auto;border:1px solid var(--line);background:var(--paper)}
+.home-gov-caption{margin-top:.9rem;color:var(--secondary);font-size:.74rem}
+@media(max-width:980px){.home-gov-card{grid-template-columns:1fr}.home-gov-card svg{max-width:20rem}}
+@media(max-width:600px){.home-governance-grid{grid-template-columns:1fr;gap:1.25rem}.home-gov-card{grid-template-columns:minmax(0,1fr) minmax(0,1.25fr);gap:.7rem}.home-gov-card + .home-gov-card{border-left:0;padding:1.25rem 0 0;border-top:1px solid var(--line)}}
+@media(max-width:360px){.home-gov-card{grid-template-columns:1fr}.home-gov-card svg{max-width:13rem}}
+
+/* Homepage: one editorial grid, consistent section and item headings. */
+.home-page #professional-contribution,
+.home-page .home-governance,
+.home-page .home-questions.home-editorial-index,
+.home-page #research.home-research-note,
+.home-page #independent-projects {
+  display:grid; grid-template-columns:minmax(0,1fr) minmax(0,2fr);
+  align-items:start; gap:1rem 2rem;
+  padding-block:clamp(1.65rem,3vw,2.7rem);
+  margin-block:0; border-bottom:1px solid var(--line);
+}
+.home-page #independent-projects {border-bottom:0}
+.home-page #professional-contribution h2,
+.home-page .home-section-label,
+.home-page #independent-projects .home-section-label,
+.home-page .outcome-label {
+  font:400 clamp(1.45rem,2.1vw,1.9rem)/1.2 var(--serif);
+  text-transform:none; letter-spacing:-.02em; margin:0;
+  color:var(--forest);
+}
+.home-page .outcome-label {color:var(--paper);margin-bottom:1.15rem}
+.home-page #professional-contribution .contribution-statement {
+  font:550 clamp(1.15rem,1.6vw,1.4rem)/1.55 var(--text);
+  max-width:62ch; text-wrap:pretty; margin:0; color:var(--forest);
+}
+.home-page #professional-contribution .contribution-context {margin-top:.85rem;max-width:62ch}
+.home-page .home-governance-intro {margin:0 0 .7rem;max-width:62ch}
+.home-page .home-governance-grid {grid-template-columns:1fr;gap:0}
+.home-page .home-gov-card {grid-template-columns:minmax(0,10.5rem) minmax(0,1fr);gap:1rem 1.3rem; padding:.75rem 0}
+.home-page .home-gov-card + .home-gov-card {border-left:0;border-top:1px solid var(--line);padding:.9rem 0 0}
+.home-page .home-gov-card h3,
+.home-page .home-essay-list h3,
+.home-page #independent-projects .project-name,
+.home-page .home-evidence-subtitle {font:400 clamp(1.15rem,1.55vw,1.4rem)/1.3 var(--serif);letter-spacing:-.01em}
+.home-page .home-governance .home-gov-caption {font-size:.77rem;line-height:1.5}
+.home-page .home-gov-card p {font-size:1rem;line-height:1.55}
+.home-page .home-editorial-index .index-intro {max-width:32ch}
+.home-page #independent-projects .project-identity {margin-top:.65rem}
+.home-page #research .research-copy p+p {margin-top:.75rem}
+.home-page .research-publishers {font-weight:550;color:var(--forest)}
+@media(max-width:760px) {
+  .home-page #professional-contribution,
+  .home-page .home-governance,
+  .home-page .home-questions.home-editorial-index,
+  .home-page #research.home-research-note,
+  .home-page #independent-projects {grid-template-columns:1fr;gap:.8rem}
+  .home-page .home-editorial-index .index-intro {max-width:62ch}
+}
+@media(max-width:480px) {
+  .home-page .home-gov-card {grid-template-columns:minmax(0,7.5rem) minmax(0,1fr);gap:.7rem}
+}
+@media(max-width:350px) {
+  .home-page .home-gov-card {grid-template-columns:1fr}
+  .home-page .home-gov-card svg {max-width:12rem}
+}
